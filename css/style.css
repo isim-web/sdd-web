@@ -5841,3 +5841,126 @@ p { margin-bottom: 1rem; }
     gap: 16px;
   }
 }
+
+/* number mobile */
+
+/* Home: Thoughts & Insights section hide */
+.insights { display: none !important; }
+
+/* Mobile menu numbers: 05 → 03, 06 → 04 */
+.mnav-item-parent:has(a[href^="/work-with-sonia/"]) .mnav-link i,
+.mnav-item-parent:has(a[href="/ventures"]) .mnav-link i {
+  font-size: 0;
+}
+
+.mnav-item-parent:has(a[href^="/work-with-sonia/"]) .mnav-link i::after,
+.mnav-item-parent:has(a[href="/ventures"]) .mnav-link i::after {
+  font-size: 0.58rem;
+  letter-spacing: 0.3em;
+}
+
+.mnav-item-parent:has(a[href^="/work-with-sonia/"]) .mnav-link i::after { content: "03"; }
+.mnav-item-parent:has(a[href="/ventures"]) .mnav-link i::after { content: "04"; }
+
+
+
+/* hide section/
+
+/* ===== TEMPORARY HIDE — wapas dikhane ke liye ye block hata do ===== */
+
+/* Desktop: Expertise + Ideas menu, About ka dropdown */
+.nav-item:has(a[href^="/expertise/"]),
+.nav-item:has(a[href^="/ideas/"]),
+.nav-item:has(> a[href="/about"]) .nav-dropdown,
+
+/* Mobile: Expertise + Ideas menu, About ka + icon aur submenu */
+.mnav-item-parent:has(a[href^="/expertise/"]),
+.mnav-item-parent:has(a[href^="/ideas/"]),
+.mnav-item-parent:has(a.mnav-link[href="/about"]) .mnav-toggle-icon,
+.mnav-item-parent:has(a.mnav-link[href="/about"]) .mnav-sub-list,
+
+/* Footer: Expertise + Ideas */
+.footer-list li:has(a[href="/expertise"]),
+.footer-list li:has(a[href="/ideas"]),
+
+/* Home: 04 Organisational Development */
+.work-card[href="/work-with-sonia/advisory"] {
+  display: none !important;
+}
+
+/* Bache hue 3 box ek line mein */
+.work-grid { grid-template-columns: repeat(3, 1fr); }
+
+@media (max-width: 900px) {
+  .work-grid { grid-template-columns: 1fr; }
+}
+/* ===== END TEMPORARY HIDE ===== */
+
+
+/* ===== HOME: alternate light purple ===== */
+body { background: #FBFAFD; }
+
+/* Plain sections */
+.feature-video,
+.philosophy,
+.media-recognition,
+.experience,
+.founder,
+.cta {
+  background: #FBFAFD;
+}
+
+/* Purple gradient sections */
+.expertise,
+.work-together,
+.testimonials,
+.insights,
+.reels {
+  background: linear-gradient(180deg, #F3EDFA 0%, #E6DAF4 100%);
+}
+
+
+/* ===== STICKY MENU ===== */
+.site-header {
+  position: fixed;
+  pointer-events: none;
+}
+
+.site-header .nav-wrap { pointer-events: auto; }
+
+/* Sirf scroll hone par */
+.site-header.is-scrolled .nav-wrap {
+  border-color: rgba(255, 255, 255, 0.16);
+  box-shadow: 0 14px 40px rgba(32, 14, 43, 0.35);
+}
+
+.site-header.is-scrolled .nav-wrap::before {
+  background: linear-gradient(120deg, #6B4490 0%, #8A63B0 50%, #6B4490 100%);
+}
+
+.site-header.is-scrolled .nav-wrap::after { opacity: 0.1; }
+
+.site-header.is-scrolled .nav-cta {
+  background: #D6A928;
+  color: #200E2B;
+  border-color: #D6A928;
+}
+
+.site-header.is-scrolled .nav-cta:hover {
+  background: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+/* Sticky menu gradient */
+.site-header.is-scrolled .nav-wrap {
+  border-color: rgba(214, 169, 40, 0.45);
+  box-shadow: 0 16px 40px -12px rgba(43, 18, 64, 0.55);
+}
+
+.site-header.is-scrolled .nav-wrap::before {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 55%),
+    linear-gradient(100deg, #2B1240 0%, #54297A 55%, #8A56A8 100%);
+}
+
+.site-header.is-scrolled .nav-wrap::after { opacity: 0; }

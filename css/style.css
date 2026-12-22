@@ -48,7 +48,7 @@ body {
   font-size: 16px;
   line-height: 1.6;
   color: var(--deep-ink);
-  background: var(--secondary);
+  background: #FBFAFD;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -1527,7 +1527,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .feature-video {
   position: relative;
-  background: var(--secondary);
+  background: #FBFAFD;
   padding: 80px 0 0;
   overflow: hidden;
   isolation: isolate;
@@ -1727,7 +1727,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .philosophy {
   position: relative;
-  background: var(--secondary);
+  background: #FBFAFD;
   padding: 96px 0 104px;
   overflow: hidden;
   isolation: isolate;
@@ -1946,7 +1946,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .expertise {
   position: relative;
-  background: linear-gradient(180deg, var(--secondary) 0%, #F1ECE4 60%, #E7DFD3 100%);
+  background: linear-gradient(180deg, #F3EDFA 0%, #E6DAF4 100%);
   padding: 100px 0 110px;
   overflow: hidden;
   isolation: isolate;
@@ -2318,7 +2318,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .media-recognition {
   position: relative;
-  background: var(--secondary);
+  background: #FBFAFD;
   padding: 96px 0 56px; /* Reduced from 100px to 56px */
   overflow: hidden;
   isolation: isolate;
@@ -2520,8 +2520,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .work-together {
   position: relative;
-  /* Changed to a warm stone tone to break up the cream */
-  background: #F1ECE4; 
+  background: linear-gradient(180deg, #F3EDFA 0%, #E6DAF4 100%);
   padding: 56px 0 100px;
   overflow: hidden;
   isolation: isolate;
@@ -2823,7 +2822,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .experience {
   position: relative;
-  background: var(--secondary);
+  background: #FBFAFD;
   padding: 100px 0 110px;
   overflow: hidden;
   isolation: isolate;
@@ -3035,7 +3034,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .founder {
   position: relative;
-  background: var(--secondary);
+  background: #FBFAFD;
   padding: 96px 0 104px;
   overflow: hidden;
 }
@@ -3617,7 +3616,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .testimonials {
   position: relative;
-  background: linear-gradient(180deg, #F7F4EE 0%, #F1E5DE 50%, #EAD7CE 100%);
+  background: linear-gradient(180deg, #F3EDFA 0%, #E6DAF4 100%);
   padding: 72px 0 0;
   overflow: hidden;
   isolation: isolate;
@@ -3901,7 +3900,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .insights {
   position: relative;
-  background: #F1ECE4; /* Warm stone background to separate from cream */
+  background: linear-gradient(180deg, #F3EDFA 0%, #E6DAF4 100%);
   padding: 100px 0 110px;
   overflow: hidden;
   isolation: isolate;
@@ -4186,7 +4185,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .cta {
   position: relative;
-  background: var(--secondary);
+  background: #FBFAFD;
   padding: 100px 0 110px;
   overflow: hidden;
   isolation: isolate;
@@ -4470,9 +4469,7 @@ p { margin-bottom: 1rem; }
    ============================================================ */
 .reels {
   position: relative;
-  background:
-    radial-gradient(ellipse at 15% 0%, rgba(214, 169, 40, 0.14) 0%, transparent 55%),
-    linear-gradient(180deg, var(--secondary) 0%, #F0EAE1 100%);
+  background: linear-gradient(180deg, #F3EDFA 0%, #E6DAF4 100%);
   padding: 48px 0 100px;
   overflow: hidden;
   isolation: isolate;
@@ -5897,29 +5894,6 @@ p { margin-bottom: 1rem; }
 /* ===== END TEMPORARY HIDE ===== */
 
 
-/* ===== HOME: alternate light purple ===== */
-body { background: #FBFAFD; }
-
-/* Plain sections */
-.feature-video,
-.philosophy,
-.media-recognition,
-.experience,
-.founder,
-.cta {
-  background: #FBFAFD;
-}
-
-/* Purple gradient sections */
-.expertise,
-.work-together,
-.testimonials,
-.insights,
-.reels {
-  background: linear-gradient(180deg, #F3EDFA 0%, #E6DAF4 100%);
-}
-
-
 /* ===== STICKY MENU ===== */
 .site-header {
   position: fixed;
@@ -5929,17 +5903,6 @@ body { background: #FBFAFD; }
 .site-header .nav-wrap { pointer-events: auto; }
 
 /* Sirf scroll hone par */
-.site-header.is-scrolled .nav-wrap {
-  border-color: rgba(255, 255, 255, 0.16);
-  box-shadow: 0 14px 40px rgba(32, 14, 43, 0.35);
-}
-
-.site-header.is-scrolled .nav-wrap::before {
-  background: linear-gradient(120deg, #6B4490 0%, #8A63B0 50%, #6B4490 100%);
-}
-
-.site-header.is-scrolled .nav-wrap::after { opacity: 0.1; }
-
 .site-header.is-scrolled .nav-cta {
   background: #D6A928;
   color: #200E2B;
@@ -5964,3 +5927,209 @@ body { background: #FBFAFD; }
 }
 
 .site-header.is-scrolled .nav-wrap::after { opacity: 0; }
+
+
+/* ============================================================
+   LEADERSHIP PROGRAM PAGE
+   ============================================================ */
+
+/* --- Section backgrounds & shared elements --- */
+.lp-approach  { background: #F5F0F8; padding: 80px 0 72px; }
+.lp-flagship  { background: #FBFAFD; padding: 104px 0; }
+.lp-formats   { background: linear-gradient(180deg, #F3EDFA 0%, #E6DAF4 100%); padding: 88px 0 98px; text-align: center; }
+
+.lp-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #754A9C;
+  margin: 0 0 20px;
+}
+
+.lp-title {
+  font-weight: 400;
+  font-size: clamp(2.1rem, 4vw, 3.25rem);
+  letter-spacing: -0.01em;
+  color: var(--primary);
+  margin: 0 0 32px;
+}
+
+.lp-title--section { font-size: clamp(1.9rem, 3.4vw, 2.75rem); margin-bottom: 50px; }
+.lp-title em { color: var(--accent); }
+
+.lp-btn { padding: 16px 32px; border-radius: 999px; }
+
+/* --- Approach --- */
+.lp-approach-grid {
+  display: grid;
+  grid-template-columns: 1.03fr 1fr;
+  gap: 108px;
+  align-items: center;
+}
+
+.lp-lead {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.22rem;
+  line-height: 1.55;
+  color: var(--primary);
+  margin: 0 0 16px;
+}
+
+.lp-text { line-height: 1.78; color: #5B4D63; margin: 0 0 34px; }
+
+.lp-panel {
+  padding: 48px 44px 34px;
+  border-radius: 6px;
+  color: var(--white);
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(138, 86, 168, 0.65) 0%, transparent 60%),
+    linear-gradient(170deg, #3A1A50 0%, #200E2B 100%);
+  box-shadow: 0 30px 60px -24px rgba(32, 14, 43, 0.55);
+}
+
+.lp-panel-title {
+  font-weight: 400;
+  font-size: 1.38rem;
+  line-height: 1.4;
+  color: var(--white);
+  max-width: 320px;
+  margin: 0 0 22px;
+}
+
+.lp-panel li {
+  padding: 16px 0;
+  border-top: 1px solid rgba(214, 169, 40, 0.35);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* --- Flagship programmes (1px gaps draw the lines) --- */
+.lp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: #D9C8E6;
+  border: 1px solid #D9C8E6;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.lp-card { background: var(--white); padding: 42px 36px 46px; }
+
+.lp-icon {
+  display: block;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 36px;
+  fill: none;
+  stroke: #754A9C;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.lp-card-title { font-weight: 400; font-size: 1.36rem; line-height: 1.34; color: var(--primary); margin: 0 0 12px; }
+.lp-card-text  { font-size: 0.94rem; line-height: 1.72; color: #5B4D63; margin: 0; }
+
+/* --- Delivery formats --- */
+.lp-formats-title {
+  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  color: var(--primary);
+  margin: 0 0 40px;
+}
+
+.lp-formats-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid #BFA3D9;
+  border-bottom: 1px solid #BFA3D9;
+  margin: 0 0 48px;
+}
+
+.lp-formats-list li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 16px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--primary);
+}
+
+.lp-formats-list li + li { border-left: 1px solid #BFA3D9; }
+
+/* --- Image placeholder (photo aane par <img> lagana hai) --- */
+.lp-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 6px;
+  background: linear-gradient(150deg, #E6DAF4 0%, #CDB8E2 100%);
+  color: #754A9C;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+}
+
+.lp-placeholder svg { width: 44px; height: 44px; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linejoin: round; }
+
+/* --- Gallery (slow moving strip) --- */
+.lp-gallery { background: #F5F0F8; padding: 0 0 104px; overflow: hidden; }
+.lp-gallery-track { display: flex; width: max-content; animation: lpGallery 60s linear infinite; }
+.lp-gallery:hover .lp-gallery-track { animation-play-state: paused; }
+.lp-gallery-group { display: flex; gap: 20px; padding-right: 20px; }
+
+.lp-shot { flex: none; width: 450px; height: 340px; border-radius: 6px; object-fit: cover; }
+
+@keyframes lpGallery { to { transform: translateX(-50%); } }
+
+/* --- Enquiry form --- */
+.lp-enquiry { background: #FBFAFD; padding: 104px 0; scroll-margin-top: 30px; }
+.lp-enquiry .lp-title--section { margin-bottom: 18px; }
+.lp-enquiry .lp-lead { margin-bottom: 44px; }
+.lp-enquiry-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 56px; align-items: stretch; }
+.lp-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.lp-enquiry-photo { width: 100%; height: 100%; min-height: 420px; border-radius: 6px; object-fit: cover; }
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+  .lp-approach-grid,
+  .lp-enquiry-grid { grid-template-columns: 1fr; gap: 56px; }
+  .lp-grid,
+  .lp-formats-list { grid-template-columns: repeat(2, 1fr); }
+  .lp-formats-list li:nth-child(3) { border-left: none; }
+  .lp-formats-list li:nth-child(n + 3) { border-top: 1px solid #BFA3D9; }
+}
+
+@media (max-width: 600px) {
+  .lp-approach { padding: 56px 0; }
+  .lp-flagship,
+  .lp-formats,
+  .lp-enquiry { padding: 68px 0; }
+  .lp-gallery { padding-bottom: 72px; }
+  .lp-gallery-group { gap: 12px; padding-right: 12px; }
+  .lp-shot { width: 280px; height: 212px; }
+  .lp-form-row { grid-template-columns: 1fr; }
+  .lp-enquiry-grid { gap: 32px; }
+  .lp-enquiry-photo { min-height: 320px; }
+  .lp-title--section { margin-bottom: 36px; }
+  .lp-panel { padding: 34px 26px 20px; }
+  .lp-grid,
+  .lp-formats-list { grid-template-columns: 1fr; }
+  .lp-card { padding: 32px 26px 34px; }
+  .lp-icon { margin-bottom: 24px; }
+  .lp-formats-list li { padding: 20px 12px; }
+  .lp-formats-list li + li { border-left: none; border-top: 1px solid #BFA3D9; }
+  .lp-btn { display: block; width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-gallery { overflow-x: auto; }
+  .lp-gallery-track { animation: none !important; }
+}
+
+/* ===== END LEADERSHIP PROGRAM PAGE ===== */

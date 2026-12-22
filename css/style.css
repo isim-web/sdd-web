@@ -1223,7 +1223,7 @@ p { margin-bottom: 1rem; }
 .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url("../assets/images/sonia-dubey-hero-bg.png");
+  background-image: url("../assets/images/sonia-dubey-hero-bg.webp");
   background-size: cover;
   background-position: center right;
   background-repeat: no-repeat;

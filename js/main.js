@@ -96,6 +96,33 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* ============================================================
+     WORK WITH SONIA — LOGO TABS
+     ============================================================ */
+  const logoTabs = Array.from(document.querySelectorAll(".ww-tab"));
+
+  const openLogoTab = (active) => {
+    logoTabs.forEach((tab) => {
+      const isActive = tab === active;
+      tab.setAttribute("aria-selected", String(isActive));
+      tab.tabIndex = isActive ? 0 : -1;
+      document.getElementById(tab.getAttribute("aria-controls")).hidden = !isActive;
+    });
+  };
+
+  logoTabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => openLogoTab(tab));
+    tab.addEventListener("keydown", (e) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      e.preventDefault();
+      const next = logoTabs[(index + step + logoTabs.length) % logoTabs.length];
+      openLogoTab(next);
+      next.focus();
+    });
+  });
+
+
+  /* ============================================================
      404 PAGE
      ============================================================ */
   if (document.body.classList.contains("page-404")) {
